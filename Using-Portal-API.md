@@ -1,8 +1,8 @@
 The Portal API is the main service point that the application should use in order to interact with the shared resource. Most of the common case when to use the API will be written in the document below. Skipping any of the steps might result into an unexpected behavior.
 
 1. **Logging in the user**    
-1.1. *8Contact the login service**    
-1.1.1.* *Use case 1:** User exists in the Portal and in the Application     
+1.1. **Contact the login service**    
+1.1.1. **Use case 1:** User exists in the Portal and in the Application     
 1.1.1.1. All user data except password is returned. Data is saved in session and db for later use    
 1.1.2. **Use case 2:** User exists in the Portal, but not in the Application    
 1.1.2.1. All user data except password is returned. The Application saves the user initial in the local DB. If there's a page for successful registration, it's shown to the user. All data is saved/redistributed in DB/Sessions.    
